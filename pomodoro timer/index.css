@@ -1,0 +1,43 @@
+#container{
+   width: 400px;
+  margin: 90px auto;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   
+}
+    
+
+h1{
+    color:rgb(32, 61, 92);
+    text-align: center;
+}
+p{
+    font-size:75px;
+    color:rgb(32, 61, 92);
+    text-align: center;
+
+}
+button{
+    margin-right: 20px;
+    height:40px;
+    width:90px;
+    border-radius: 5px;
+    border-style: none;
+    
+}
+#startbtn{
+    background-color: green;
+    color:white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left:50px;
+    
+}
+#stopbtn{
+    background-color: rgb(226, 6, 6);
+    color:white;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#resetbtn{
+    background-color: grey;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
